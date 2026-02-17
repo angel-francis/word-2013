@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Aria send telemetry using Compact JS SDK</title>
+    <script src=".\aria-webjs-compact-sdk-1.2.2.min.js" type="text/javascript"></script>
+</head>
+<!-- HTML page to send telemetry data using ARIA WEB JS SDK 1.2.2 -->
+<body>
+    <script type="text/javascript">
+        window.onload = onPageLoad;
+        window.onunload = onPageUnLoad;
+        window.onerror = showError;
+
+        function showError(msg, url, line) {
+            var text = "ARIA Telemetry HTML Page Error: " + msg + " URL: " + url + " Line Number: " + line;
+            window.external.LogError(text);
+            return true;
+        }
+
+        //Initialize telemetry
+        function onPageLoad() {
+            // get uri and decode, to restore the URI as it is sent.
+            var vars = convertQueryParamStrToKeyValuePairs(decodeURI(window.location.href));
+            if (typeof (AWT) !== "undefined" && AWT !== null) {
+                AWT.initialize(vars["ARIAKEY"]);
+            }
+        }
+
+        function onPageUnLoad() {
+            if (typeof (AWT) !== "undefined" && AWT !== null) {
+                // Flush telemetry events
+                AWT.flushAndTeardown();
+            }
+        }
+
+        // Function to get the parameters in array vars and return
+        function convertQueryParamStrToKeyValuePairs(queryParamStr) {
+            var vars = {};
+
+            // get the params into array (vars) as key\value pairs.
+            queryParamStr.replace(/[?&]+([^=&]+)=([^&]*)/gi, function (m, key, value) {
+                var validKeyExp = /^[a-zA-Z0-9.]+$/g;
+                var validValueExp1 = /\`|\~|\!|\%|\^|\&|\||\'|\<|\>|\?|\""/i; // not considered --->> /\=-+*_@#$.,:;[]{}()<whitespace\s>
+                var validValueExp2 = /<script>/g;
+                if (key.match(validKeyExp) && !value.match(validValueExp1) && !value.match(validValueExp2)) {
+                    vars[key] = value;
+                }
+            });
+            return vars;
+        }
+
+        function SendTelemetryEvent(eventPropsStr) {
+            var vars = convertQueryParamStrToKeyValuePairs(eventPropsStr);
+
+            if (typeof (AWT) !== "undefined" && AWT !== null) {
+                sendEvents(vars);
+            }
+        }
+
+        // Send telemetry event to ARIA
+        function sendEvents(vars) {
+            var event = {
+                name: vars["EventType"],
+                properties: vars
+            }
+            AWT.logEvent(event);
+        }
+    </script>
+</body>
+</html>

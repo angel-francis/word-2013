@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HelpCollection DTDVersion="1.0" LangId="3082" Title="MS.WINWORD.15.3082">
+  <TOCDef File="WINWORD_COL.HxT" />
+  <KeywordIndexDef File="WINWORD_F_COL.HxK" />
+  <KeywordIndexDef File="WINWORD_K_COL.HxK" />
+  <ItemMoniker Name="!DefaultTOC" ProgId="HxDs.HxHierarchy" InitData="WINWORD" />
+  <ItemMoniker Name="!DefaultFullTextSearch" ProgId="HxDs.HxFullTextSearch" InitData=";!DefaultContextWindowIndex" />
+  <ItemMoniker Name="!DefaultKeywordIndex" ProgId="HxDs.HxIndex" InitData="K" />
+  <ItemMoniker Name="!DefaultContextWindowIndex" ProgId="HxDs.HxIndex" InitData="F" />
+</HelpCollection>

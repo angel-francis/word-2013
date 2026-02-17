@@ -1,0 +1,88 @@
+﻿ <?xml version="1.0" encoding="utf-8" ?> <categories>
+  <word>
+    <ct assetid="ZZ100000249991" name="Actas" icon="26" />
+    <ct assetid="ZZ100000019991" name="Agendas" icon="15" />
+    <ct assetid="ZZ100000259991" name="Boletines" icon="11" />
+    <ct assetid="ZZ100000069991" name="Calendarios" icon="3" />
+    <ct assetid="ZZ100000219991" name="Cartas" icon="23" />
+    <ct assetid="ZZ100000079991" name="Contratos" icon="18" />
+    <ct assetid="ZZ100000319991" name="Currículos" icon="14" />
+    <ct assetid="ZZ100000389991" name="Diapositivas de diseño" icon="27" />
+    <ct assetid="ZZ100000029991" name="Diplomas" icon="0" />
+    <ct assetid="ZZ100000349991" name="Diseño de fondo" icon="37" />
+    <ct assetid="ZZ100000209991" name="Etiquetas" icon="10" />
+    <ct assetid="ZZ100000189991" name="Facturas" icon="22" />
+    <ct assetid="ZZ100000119991" name="Faxes" icon="20" />
+    <ct assetid="ZZ100000039991" name="Folletos" icon="1" />
+    <ct assetid="ZZ100000139991" name="Formularios" icon="6" />
+    <ct assetid="ZZ100000359991" name="Horarios" icon="32" />
+    <ct assetid="ZZ100000299991" name="Informes" icon="13" />
+    <ct assetid="ZZ100000109991" name="Informes de gastos" icon="33" />
+    <ct assetid="ZZ100000169991" name="Inventarios" icon="21" />
+    <ct assetid="ZZ100000179991" name="Invitaciones" icon="9" />
+    <ct assetid="ZZ100000229991" name="Listas" icon="24" />
+    <ct assetid="ZZ100000239991" name="Memorandos" icon="25" />
+    <ct assetid="ZZ100001029991" name="Office Mobile" icon="" />
+    <ct assetid="ZZ100000269991" name="Planes" icon="17" />
+    <ct assetid="ZZ100000329991" name="Programaciones" icon="30" />
+    <ct assetid="ZZ100000279991" name="Programadores" icon="35" />
+    <ct assetid="ZZ100000129991" name="Prospectos" icon="5" />
+    <ct assetid="ZZ100000289991" name="Recibos" icon="36" />
+    <ct assetid="ZZ100000099991" name="Sobres" icon="4" />
+    <ct assetid="ZZ100000159991" name="Tarjetas de felicitación" icon="8" />
+    <ct assetid="ZZ100000059991" name="Tarjetas de presentación" icon="2" />
+    <ct assetid="ZZ100000149991" name="Vales de regalo" icon="7" />
+    <ct assetid="ZZ100000369991" name="Más categorías" icon="41" />
+  </word>
+  <excel>
+    <ct assetid="ZZ100000019991" name="Agendas" icon="15" />
+    <ct assetid="ZZ100000069991" name="Calendarios" icon="3" />
+    <ct assetid="ZZ100000349991" name="Diseño de fondo" icon="37" />
+    <ct assetid="ZZ100000189991" name="Facturas" icon="22" />
+    <ct assetid="ZZ100000359991" name="Horarios" icon="32" />
+    <ct assetid="ZZ100000299991" name="Informes" icon="13" />
+    <ct assetid="ZZ100000109991" name="Informes de gastos" icon="33" />
+    <ct assetid="ZZ100000339991" name="Instrucciones" icon="31" />
+    <ct assetid="ZZ100000169991" name="Inventarios" icon="21" />
+    <ct assetid="ZZ100000229991" name="Listas" icon="24" />
+    <ct assetid="ZZ100001029991" name="Office Mobile" icon="" />
+    <ct assetid="ZZ100000049991" name="Presupuestos" icon="16" />
+    <ct assetid="ZZ100000329991" name="Programaciones" icon="30" />
+    <ct assetid="ZZ100000279991" name="Programadores" icon="35" />
+    <ct assetid="ZZ100000289991" name="Recibos" icon="36" />
+    <ct assetid="ZZ100000369991" name="Más categorías" icon="41" />
+  </excel>
+  <powerpoint>
+    <ct assetid="ZZ100000069991" name="Calendarios" icon="3" />
+    <ct assetid="ZZ100000089991" name="Diagramas" icon="19" />
+    <ct assetid="ZZ100000379991" name="Diapositivas de contenido" icon="34" />
+    <ct assetid="ZZ100000389991" name="Diapositivas de diseño" icon="27" />
+    <ct assetid="ZZ100000029991" name="Diplomas" icon="0" />
+    <ct assetid="ZZ100000299991" name="Informes" icon="13" />
+    <ct assetid="ZZ100001029991" name="Office Mobile" icon="" />
+    <ct assetid="ZZ100000399991" name="Presentaciones" icon="28" />
+    <ct assetid="ZZ100000329991" name="Programaciones" icon="30" />
+    <ct assetid="ZZ100000369991" name="Más categorías" icon="41" />
+  </powerpoint>
+  <access>
+    <ct assetid="ZZ100001049991" name="Activos" icon="42" />
+    <ct assetid="ZZ100001059991" name="Contactos" icon="43" />
+    <ct assetid="ZZ100001069991" name="Problemas y tareas" icon="44" />
+    <ct assetid="ZZ100001079991" name="ONGs" icon="45" />
+    <ct assetid="ZZ100001089991" name="Proyectos" icon="46" />
+  </access>
+  <project>
+    <ct assetid="ZZ100000269991" name="Planes" icon="17" />
+    <ct assetid="ZZ100000369991" name="Más categorías" icon="41" />
+    <ct assetid="ZZ100000279991" name="Programadores" icon="35" />
+    <ct assetid="ZZ100000329991" name="Programaciones" icon="30" />
+  </project>
+  <visio>
+    <ct assetid="ZZ100000069991" name="Calendarios" icon="3" />
+    <ct assetid="ZZ100000089991" name="Diagramas" icon="19" />
+    <ct assetid="ZZ100000369991" name="Más categorías" icon="41" />
+    <ct assetid="ZZ100000269991" name="Planes" icon="17" />
+    <ct assetid="ZZ100000279991" name="Programadores" icon="35" />
+    <ct assetid="ZZ100000329991" name="Programaciones" icon="30" />
+  </visio>
+</categories>
